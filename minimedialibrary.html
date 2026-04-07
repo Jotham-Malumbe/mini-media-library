@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Media Library (No JS)</title>
+
+  <style>
+    /* BODY STYLING */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #222;
+    }
+
+    h2 {
+      color: #555;
+      margin-top: 40px;
+    }
+
+    /* MEDIA ELEMENTS STYLING */
+    audio, video {
+      margin: 15px 0;
+      border: 3px solid #333;
+      border-radius: 10px;
+      max-width: 100%; /* Makes media responsive */
+    }
+
+    /* MEDIA CONTAINER */
+    .media-container {
+      display: flex;
+      flex-wrap: wrap; /* Allow multiple media to wrap on small screens */
+      justify-content: center;
+      gap: 30px; /* Space between media items */
+    }
+
+    .media-item {
+      flex: 1 1 300px; /* Minimum width 300px, grow if space allows */
+      max-width: 400px;
+    }
+
+    .media-item h3 {
+      font-size: 18px;
+      color: #444;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Mini Media Library (No JavaScript)</h1>
+
+  <!-- AUDIO LIBRARY -->
+  <h2>Audio Collection</h2>
+  <div class="media-container">
+    <!-- AUDIO ITEM 1 -->
+    <div class="media-item">
+      <h3>Relaxing Music</h3>
+      <audio controls>
+        <source src="relaxing.mp3" type="audio/mpeg">
+        <source src="relaxing.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+
+    <!-- AUDIO ITEM 2 -->
+    <div class="media-item">
+      <h3>Upbeat Song</h3>
+      <audio controls>
+        <source src="upbeat.mp3" type="audio/mpeg">
+        <source src="upbeat.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+  </div>
+
+  <!-- VIDEO LIBRARY -->
+  <h2>Video Collection</h2>
+  <div class="media-container">
+    <!-- VIDEO ITEM 1 -->
+    <div class="media-item">
+      <h3>Nature Documentary</h3>
+      <video width="320" height="180" controls poster="nature.jpg">
+        <source src="nature.mp4" type="video/mp4">
+        <source src="nature.webm" type="video/webm">
+        <track src="nature_subs.vtt" kind="subtitles" srclang="en" label="English">
+        Your browser does not support the video element.
+      </video>
+    </div>
+
+    <!-- VIDEO ITEM 2 -->
+    <div class="media-item">
+      <h3>Funny Clip</h3>
+      <video width="320" height="180" controls poster="funny.jpg">
+        <source src="funny.mp4" type="video/mp4">
+        <source src="funny.webm" type="video/webm">
+        <track src="funny_subs.vtt" kind="subtitles" srclang="en" label="English">
+        Your browser does not support the video element.
+      </video>
+    </div>
+  </div>
+
+</body>
+</html>
